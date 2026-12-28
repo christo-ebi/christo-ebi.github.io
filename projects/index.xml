@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Projects on Christopher Ebenezer</title>
+    <link>https://christo-ebi.github.io/projects/</link>
+    <description>Recent content in Projects on Christopher Ebenezer</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 Christopher Ebenezer. All rights reserved. No scraping or AI training.</copyright>
+    <atom:link href="https://christo-ebi.github.io/projects/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Satellite Downlink Application</title>
+      <link>https://christo-ebi.github.io/projects/satellite-downlink/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://christo-ebi.github.io/projects/satellite-downlink/</guid>
+      <description>Lock-free, zero-copy downlink software that raised X-Band bandwidth utilisation from 10% to 100%.</description>
+      
+    </item>
+    
+    <item>
+      <title>Spacecraft Communication Stack</title>
+      <link>https://christo-ebi.github.io/projects/spacecraft-comms/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://christo-ebi.github.io/projects/spacecraft-comms/</guid>
+      <description>The C&amp;amp;DH stack linking the on-board computer and payload, built on CCSDS and ECSS PUS.</description>
+      
+    </item>
+    
+    <item>
+      <title>Payload Avionics Platform</title>
+      <link>https://christo-ebi.github.io/projects/payload-avionics/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://christo-ebi.github.io/projects/payload-avionics/</guid>
+      <description>Reusable payload avionics software for a new sub-200KG satellite platform.</description>
+      
+    </item>
+    
+    <item>
+      <title>Burst Imaging Pipeline</title>
+      <link>https://christo-ebi.github.io/projects/burst-imaging/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://christo-ebi.github.io/projects/burst-imaging/</guid>
+      <description>High-cadence image capture, triggered once the satellite has stabilised on its target.</description>
+      
+    </item>
+    
+    <item>
+      <title>Fail-safe OTA Updates</title>
+      <link>https://christo-ebi.github.io/projects/ota-updates/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://christo-ebi.github.io/projects/ota-updates/</guid>
+      <description>Over-the-air updates for Linux, RTOS and bootloader images with A/B redundancy.</description>
+      
+    </item>
+    
+    <item>
+      <title>In-house Yocto BSP Layer</title>
+      <link>https://christo-ebi.github.io/projects/yocto-bsp/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://christo-ebi.github.io/projects/yocto-bsp/</guid>
+      <description>A new BSP layer that reduced vendor dependency and saved $80K a year.</description>
+      
+    </item>
+    
+    <item>
+      <title>On-device Anomaly Detection</title>
+      <link>https://christo-ebi.github.io/projects/edge-anomaly-detection/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://christo-ebi.github.io/projects/edge-anomaly-detection/</guid>
+      <description>A proof of concept that detects anomalies in refrigeration systems, using machine learning on the device.</description>
+      
+    </item>
+    
+    <item>
+      <title>EN12830 Data Logger</title>
+      <link>https://christo-ebi.github.io/projects/data-logger/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://christo-ebi.github.io/projects/data-logger/</guid>
+      <description>A CPU and memory-optimized data logger that complies with the EN12830 standard.</description>
+      
+    </item>
+    
+    <item>
+      <title>X-ray Bone Segmentation</title>
+      <link>https://christo-ebi.github.io/projects/xray-segmentation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://christo-ebi.github.io/projects/xray-segmentation/</guid>
+      <description>An image pipeline that extracts bone dimensions from X-ray scans.</description>
+      
+    </item>
+    
+  </channel>
+</rss>

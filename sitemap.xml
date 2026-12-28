@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://christo-ebi.github.io/projects/satellite-downlink/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/projects/spacecraft-comms/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/projects/payload-avionics/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/projects/burst-imaging/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/projects/ota-updates/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/projects/yocto-bsp/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/projects/edge-anomaly-detection/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/projects/data-logger/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/projects/xray-segmentation/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/posts/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/</loc>
+  </url>
+  <url>
+    <loc>https://christo-ebi.github.io/projects/</loc>
+  </url>
+</urlset>

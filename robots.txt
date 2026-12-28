@@ -1,0 +1,44 @@
+# All rights reserved. Do not scrape this site, and do not use any of it to train,
+# fine-tune, evaluate or ground AI models. See the LICENSE.md file in the repository.
+
+# AI crawlers and AI training opt-outs. The rule at the end covers everyone not named here.
+# Keep this group first: some crawlers stop at the first name that partly matches
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Meta-ExternalAgent
+User-agent: Meta-ExternalFetcher
+User-agent: Amazonbot
+User-agent: Bytespider
+User-agent: GoogleOther
+User-agent: Google-CloudVertexBot
+User-agent: MistralAI-User
+User-agent: cohere-ai
+User-agent: DeepSeekBot
+User-agent: Diffbot
+Disallow: /
+
+# Search engines and LinkedIn link previews are welcome
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: LinkedInBot
+Content-Signal: search=yes, ai-input=no, ai-train=no
+Allow: /
+
+# Everyone else
+User-agent: *
+Content-Signal: search=no, ai-input=no, ai-train=no
+Disallow: /
+
+Sitemap: https://christo-ebi.github.io/sitemap.xml

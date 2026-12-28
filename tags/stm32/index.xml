@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>STM32 on Christopher Ebenezer</title>
+    <link>https://christo-ebi.github.io/tags/stm32/</link>
+    <description>Recent content in STM32 on Christopher Ebenezer</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 Christopher Ebenezer. All rights reserved. No scraping or AI training.</copyright>
+    <atom:link href="https://christo-ebi.github.io/tags/stm32/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>On-device Anomaly Detection</title>
+      <link>https://christo-ebi.github.io/projects/edge-anomaly-detection/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://christo-ebi.github.io/projects/edge-anomaly-detection/</guid>
+      <description>A proof of concept that detects anomalies in refrigeration systems, using machine learning on the device.</description>
+      
+    </item>
+    
+  </channel>
+</rss>
